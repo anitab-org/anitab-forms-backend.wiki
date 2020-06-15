@@ -5,7 +5,7 @@
 * [Getting Started](Getting-Started)
 * How to Contribute
     * [Commit Message Style Guide](Commit-Message-Style-Guide)
-    * [Test the App](How-to-Test-the-Application)
+    * [Quality Assurance Test Cases](Quality-Assurance)
     * [Maintainer Guidelines](Maintainer-Guidelines)
 
 **Documentation**
@@ -13,9 +13,15 @@
 * [Project Requirements](Project-Requirements)
 * Setup and Install
     * [Fork, Clone & Remote](Fork,-Clone-&-Remote)
-    * [Open Project on ______](Open-the-Project-in-)
-* [Tech Stack](Tech-Stack)
-* [User Interface Design](User-Interface-Design)
+    * [Export Environment Variables](Environment-Variables)
+* Development
+    * [Tech Stack](Tech-Stack)
+    * [Coding Standards](Coding-Standards)
+    * [Technical Decisions](Technical-Decisions)
+    * [Code Organization](Code-Organization)
+    * [User Authentication](User-Authentication)
+    * [Using Backend _________](Using-Backend-)
+* [Database Design](Database-Design)
 * Initial Docs
     * [Backend Documentation](url)
     * [App Documentation](url)
