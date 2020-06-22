@@ -1,5 +1,7 @@
-Summary
+### Summary
 
-Language: Python 3.7+
-Framework: Django & Django REST Framework
-Database: PostgreSQL
+**Language:** Python 3.7+ 
+<br>
+**Framework:** Django & Django REST Framework
+<br>
+**Database:** PostgreSQL
