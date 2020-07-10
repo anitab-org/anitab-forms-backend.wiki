@@ -1,6 +1,6 @@
 # Open Source Programs Backend
 
-* [Home](url)
+* [Home](https://github.com/anitab-org/open-source-programs-backend/wiki)
 * [About AnitaB.org Open Source](anitab.org)
 * [Getting Started](Getting-Started)
 * How to Contribute
