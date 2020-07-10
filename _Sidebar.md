@@ -1,7 +1,7 @@
 # Open Source Programs Backend
 
 * [Home](url)
-* [About AnitaB.org Open Source](url)
+* [About AnitaB.org Open Source](anitab.org)
 * [Getting Started](Getting-Started)
 * How to Contribute
     * [Commit Message Style Guide](Commit-Message-Style-Guide)
