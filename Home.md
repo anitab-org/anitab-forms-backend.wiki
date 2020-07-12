@@ -1,7 +1,7 @@
 Welcome to the open-source-programs-backend wiki!
 
 ## About
-**Open Source Programs** is a project which aims towards simplifying the management work of the mentors and organizations. The goal is to make reviewing and notifying simpler, systematic and manageable. This will help in easy processing and hosting of the Open Source Programs be it a 4-week or a 6-month long program. This was proposed as an [original GSoC'20 project](https://summerofcode.withgoogle.com/organizations/4752039663370240/) by [Bismita Guha](https://github.com/bismitaguha) under the guidance of [Maybelline Burgos](https://github.com/mayburgos), [Monal Shadi](https://github.com/Monal5031) and [Abha Wadjikar](https://github.com/abha224) as mentors.
+**Open Source Programs** is a project which aims towards simplifying the management work of the mentors and organizations. The goal is to make reviewing and notifying simpler, systematic and manageable. This will help in easy processing and hosting of the Open Source Programs be it a 4-week or a 6-month long program. This was proposed as an [original GSoC'20 project](https://summerofcode.withgoogle.com/organizations/4752039663370240/) by [Bismita Guha](https://github.com/bismitaguha) under the guidance of [Maybelline Burgos](https://github.com/mayburgos), [Monal Shadi](https://github.com/Monal5031), [Abha Wadjikar](https://github.com/abha224) and [Siddharth Venu](https://github.com/sidvenu) as mentors.
 As the first version of the application, the focus will be on the implementation of the following aspects:
 - Building a  Minimal Viable Product (MVP) as the first version of the application.
 - Digitalize student progress tracking
@@ -10,7 +10,7 @@ As the first version of the application, the focus will be on the implementation
 - Add Frontend to support APIs
 - Add relevant documentation and tests for the same.
 
-The backend of this project can be found [here](https://github.com/anitab-org/open-source-programs-backend).
+The frontend of this project can be found [here](https://github.com/anitab-org/open-source-programs-web).
 
 ## AnitaB.org Open Source
 [AnitaB.org](https://anitab.org/) works towards increasing diversity in STEM careers and technical fields. AnitaB.org helps women make significant contributions to technical fields. Our programs and awards highlight the accomplishments of women technologists, while our events and communities enable women to establish their peer networks.
