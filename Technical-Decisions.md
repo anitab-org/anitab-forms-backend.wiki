@@ -14,3 +14,10 @@ These are a few reasons why Django is considered as an apt framework for this pr
 - Django, evolving as a very popular framework, has an excellent community of developers because of which easy help is available, just a google search away.
 
 Anyone wishing to try their hands on Django can check out the excellent documentation by checking out this [link](https://docs.djangoproject.com/en/3.0/)
+
+## PostgreSQL
+
+[PostgreSQL](https://www.postgresql.org/) is a powerful, open-source object-relational database system that uses and extends the SQL language combined with many features that safely store and scale the most complicated data workloads.
+
+- All needed data types are supported in PostgreSQL. PostgreSQL comes with many features aimed to help developers build applications, administrators to protect data integrity and build fault-tolerant environments, and help you manage your data no matter how big or small the dataset.
+- PostgreSQL is highly extensible. For example, you can define your own data types or build out custom functions. PostgreSQL tries to confirm with the SQL standard where such conformance does not contradict traditional features or could lead to poor architectural decisions.
