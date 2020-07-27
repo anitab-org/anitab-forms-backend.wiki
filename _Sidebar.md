@@ -27,7 +27,7 @@
     * [App Documentation](url)
 * [Main Concepts](Main-Base-Concepts)
     * [Process Automation](Process-Automation)
-* [Future Ideas](Future-Ideas)
+* [Future Ideas](https://github.com/anitab-org/open-source-programs-web/wiki/Future-Ideas)
 
 **GSoC Students**
 
