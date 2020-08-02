@@ -5,9 +5,9 @@
 * [About AnitaB.org Open Source](https://github.com/anitab-org/open-source-programs-web/wiki/About-AnitaB.org-Open-Source)
 * [Getting Started](Getting-Started)
 * How to Contribute
-    * [Commit Message Style Guide](Commit-Message-Style-Guide)
+    * [Commit Message Style Guide](https://github.com/anitab-org/open-source-programs-web/wiki/Commit-Message-Style-Guide)
     * [Quality Assurance Test Cases](Quality-Assurance)
-    * [Maintainer Guidelines](Maintainer-Guidelines)
+    * [Maintainer Guidelines](https://github.com/anitab-org/open-source-programs-web/wiki/Maintainer-Guidelines)
 
 **Documentation**
 
