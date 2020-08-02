@@ -11,9 +11,9 @@
 
 **Documentation**
 
-* [Project Requirements](Project-Requirements)
+* [Project Requirements](https://docs.google.com/document/d/1xl9F5kMZrKo4mNhnP0SKpk7WkQc8PLca1ym7EZMpjSc/edit)
 * Setup and Install
-    * [Fork, Clone & Remote](Fork,-Clone-&-Remote)
+    * [Fork, Clone, Remote & Pull Request](https://github.com/anitab-org/open-source-programs-web/wiki/Fork,-Clone,-Remote-and-Pull-Request)
     * [Export Environment Variables](Environment-Variables)
 * Development
     * [Tech Stack](Tech-Stack)
@@ -24,7 +24,7 @@
     * [Using Backend _________](Using-Backend-)
 * [Database Design](Database-Design)
 * Initial Docs
-    * [Backend Documentation](https://documenter.getpostman.com/view/11324046/Szzoaw1q?version=latest)
+    * [Backend Documentation](https://documenter.getpostman.com/view/11324046/Szzoaw1q)
     * [App Documentation](url)
 * [Main Concepts](Main-Base-Concepts)
     * [Process Automation](Process-Automation)
