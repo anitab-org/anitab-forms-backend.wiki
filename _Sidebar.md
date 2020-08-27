@@ -33,4 +33,4 @@
 **GSoC Students**
 
 * [2020 - Bismita Guha](https://github.com/anitab-org/open-source-programs-web/wiki/GSoC-2020-Bismita-Guha)
-* GSoC All Final Reports
+* [GSoC All Final Reports](GSoC-All-Final-Reports)
