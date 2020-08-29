@@ -27,7 +27,8 @@
     * [Backend Documentation](https://documenter.getpostman.com/view/11324046/Szzoaw1q)
     * [App Documentation](url)
 * [Main Concepts](Main-Base-Concepts)
-    * [Process Automation](Process-Automation)
+    * [Forms](Forms)
+    * [Automation and Filtering](Automation-and-Filtering)
 * [Future Ideas](https://github.com/anitab-org/open-source-programs-web/wiki/Future-Ideas)
 
 **GSoC Students**
