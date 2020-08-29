@@ -25,7 +25,6 @@
 * [Database Design](Database-Design)
 * Initial Docs
     * [Backend Documentation](https://documenter.getpostman.com/view/11324046/Szzoaw1q)
-    * [App Documentation](url)
 * [Main Concepts](Main-Base-Concepts)
     * [Forms](Forms)
     * [Automation and Filtering](Automation-and-Filtering)
