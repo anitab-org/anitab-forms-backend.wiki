@@ -1,0 +1,16 @@
+## Guidelines
+Make sure contributors are respecting the Contribution Guidelines. If they don't let them know about it: what is missing, what was disrespected?
+
+## Code Review
+- When possible get a second opinion before merging.
+- Make sure the PR has a link to the issue.
+- If you can, let them know why your change request makes sense.
+- (nice to have) If you have time, thank them for contributing to the project.
+- If the PR involves the addition of an API request or change in a format or any previously existing API request, make sure Postman docs are properly updated and committed along with the PR.
+- **Make sure that, if the PR changes actual code, to properly test it or wait for someone to confirm the behavior**
+
+## Merging PRs
+
+- Minimum 1 approval is needed to get a PR merged
+- Select **Squash and Merge**.
+- Edit commit if necessary to follow our [Commit Message style guide](https://github.com/anitab-org/open-source-programs-web/wiki/Commit-Message-Style-Guide) and leave the PR id in the message.
