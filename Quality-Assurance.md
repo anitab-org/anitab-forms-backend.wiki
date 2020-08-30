@@ -1,4 +1,4 @@
-Currently all the APIs are being run through common tests to verify their working
+Currently, all the APIs are being run through common tests to verify their working. You get to view the status codes in your Network tab too.
 
 ### User Registration
 
