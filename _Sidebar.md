@@ -21,7 +21,6 @@
     * [Technical Decisions](Technical-Decisions)
     * [Code Organization](Code-Organization)
     * [User Authentication](User-Authentication)
-    * [Using Backend _________](Using-Backend-)
 * [Database Design](Database-Design)
 * Initial Docs
     * [Backend Documentation](https://documenter.getpostman.com/view/11324046/Szzoaw1q)
