@@ -7,7 +7,7 @@
 * How to Contribute
     * [Commit Message Style Guide](https://github.com/anitab-org/open-source-programs-web/wiki/Commit-Message-Style-Guide)
     * [Quality Assurance Test Cases](Quality-Assurance)
-    * [Maintainer Guidelines](https://github.com/anitab-org/open-source-programs-web/wiki/Maintainer-Guidelines)
+    * [Maintainer Guidelines](Maintainer-Guidelines)
 
 **Documentation**
 
