@@ -29,7 +29,8 @@
     * [Automation and Filtering](Automation-and-Filtering)
 * [Future Ideas](https://github.com/anitab-org/open-source-programs-web/wiki/Future-Ideas)
 
-* [GSoC All Final Reports](GSoC-All-Final-Reports)
+**[GSoC All Final Reports](GSoC-All-Final-Reports)**
+
 **GSoC Students**
 
 * [2020 - Bismita Guha](https://github.com/anitab-org/open-source-programs-web/wiki/GSoC-2020-Bismita-Guha)
